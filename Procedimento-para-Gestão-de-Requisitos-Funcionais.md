@@ -10,6 +10,9 @@ Criar uma issue no Github com o prefixo [RF000], onde 000 é um número de 0 at�
 * Importantes
 * Desejáveis
 
+
+# Criar a descrição narrativa do caso de uso
+
 [RF000] Prioridade: Descrição: Pré-condição: Pós-condição:
 
 Fluxo de eventos principal
