@@ -1,6 +1,6 @@
 # Ciclo de vida do requisito.
 
-Image...
+![](https://github.com/hducati/UNIMEP-ES-01/blob/master/clico_requisitos.png)
 
 # Padrão de criação do requisito funcional.
 Criar uma issue no Github com o prefixo [RF000], onde 000 é um número de 0 até 999.
