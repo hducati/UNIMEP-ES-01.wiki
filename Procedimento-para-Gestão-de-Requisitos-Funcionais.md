@@ -18,6 +18,6 @@ Fluxo de eventos principal
 3. nonononononono
 
 Fluxos secundários
-No passo 2, nonononononono
+* No passo 2, nonononononono
 
 
