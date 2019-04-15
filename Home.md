@@ -1,4 +1,4 @@
-![logo Sky Pro Messenger](https://ibb.co/LYFVwCW)# Bem vindo à Wiki do Sky Pro Messenger.
+# Bem vindo à Wiki do Sky Pro Messenger.
 
 Aqui estão organizados todos os Templates e Planos para o projeto elaborados por membros do Sky Pro Messenger - grupo de estudantes da disciplina de Engenharia de Software, do 5º semestre de Sistemas de Informação da UNIMEP - Universidade Metodista de Piracicaba.
 
